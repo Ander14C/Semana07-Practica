@@ -1,0 +1,10 @@
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\bin\Debug\Programs.exe.config
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\bin\Debug\Programs.exe
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\bin\Debug\Programs.pdb
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\bin\Debug\Clases.dll
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\bin\Debug\Clases.pdb
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\obj\Debug\Programs.csproj.AssemblyReference.cache
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\obj\Debug\Programs.csproj.CoreCompileInputs.cache
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\obj\Debug\Programs.csproj.Up2Date
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\obj\Debug\Programs.exe
+C:\Users\UCC20424\Documents\PROYECTOS DIARS\Semana07-Practica\Programs\obj\Debug\Programs.pdb

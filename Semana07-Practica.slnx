@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Clases/Clases.csproj" />
+  <Project Path="Clases2/Clases2.csproj" />
+  <Project Path="Ejercicio02-Practica/Ejercicio02-Practica.csproj" />
+  <Project Path="Programs/Programs.csproj" />
+</Solution>
